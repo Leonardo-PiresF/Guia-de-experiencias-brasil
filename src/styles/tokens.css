@@ -1,0 +1,104 @@
+/**
+ * Guia de Experiências Brasil — Design Tokens
+ *
+ * Fonte única de verdade para cores, tipografia, espaçamento e motion.
+ * Nunca usar valores "mágicos" direto nos componentes — sempre referenciar
+ * estas variáveis (via Tailwind theme ou var(--token) diretamente).
+ */
+
+:root {
+  /* ============ Cores ============ */
+  --color-bg-page: #f8f7f2;
+  --color-bg-card: #ffffff;
+
+  --color-primary: #3a7ca5;
+  --color-primary-dark: #2f6486;
+  --color-secondary: #7db6d6;
+  --color-support: #7daf7c;
+  --color-editorial: #e6d7b9;
+
+  --color-text-main: #2e2e2e;
+  --color-text-muted: #6b6b6b;
+  --color-text-inverse: #ffffff;
+
+  /* Cores pontuais de badges editoriais (uso restrito, ver Badge.tsx) */
+  --color-badge-trending: #3a7ca5; /* usa a primária — terracota removida da paleta */
+  --color-badge-heart: #c97b8a;
+
+  /* ============ Tipografia ============ */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ============ Layout ============ */
+  --max-width: 1440px;
+  --content-width: 1280px;
+  --navbar-height: 80px;
+  --navbar-height-mobile: 64px;
+  --hero-height: 90vh;
+  --hero-height-mobile: 85vh;
+
+  /* ============ Espaçamento ============ */
+  --space-section: 80px;
+  --space-section-mobile: 48px;
+
+  /* ============ Bordas ============ */
+  --radius-card: 16px;
+  --radius-button: 999px;
+  --radius-input: 999px;
+
+  /* ============ Sombras ============ */
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.07);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-navbar: 0 1px 0 rgba(0, 0, 0, 0.04);
+
+  /* ============ Motion ============ */
+  --duration-fast: 200ms;
+  --duration-base: 300ms;
+  --easing-default: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ============ Glass Effect ============ */
+  --glass-bg: rgba(248, 247, 242, 0.85);
+  --glass-blur: 16px;
+  --glass-border: rgba(255, 255, 255, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg-page);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Respeita usuários com preferência por menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * Foco de teclado visível e consistente (acessibilidade).
+ * Usa :focus-visible para não aparecer em cliques de mouse, só em navegação
+ * por teclado — evita o anel padrão do navegador ficar "quadrado" sobre
+ * elementos com cantos arredondados (pílulas, cards).
+ */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

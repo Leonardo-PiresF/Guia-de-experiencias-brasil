@@ -1,0 +1,147 @@
+[
+  {
+    "id": "col-01",
+    "slug": "roteiro-3-dias-maceio",
+    "title": "Roteiro de 3 dias em Maceió",
+    "description": "Um roteiro enxuto para quem quer sentir o melhor de Maceió sem pressa: praias, gastronomia local e um pôr do sol inesquecível.",
+    "coverImage": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+    "experienceIds": [
+      "exp-001",
+      "exp-002",
+      "exp-003",
+      "exp-004",
+      "exp-005",
+      "exp-006"
+    ],
+    "city": "Maceió",
+    "estimatedBudget": "R$ 1.500",
+    "idealDuration": "3 dias",
+    "bestSeason": "Setembro"
+  },
+  {
+    "id": "col-02",
+    "slug": "praias-por-do-sol",
+    "title": "Melhores praias para pôr do sol",
+    "description": "Uma seleção de praias onde o entardecer rouba a cena. Vale reservar o fim da tarde para cada uma delas.",
+    "coverImage": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+    "experienceIds": [
+      "exp-001",
+      "exp-002",
+      "exp-010",
+      "exp-011",
+      "exp-016",
+      "exp-017"
+    ],
+    "estimatedBudget": null,
+    "idealDuration": null,
+    "bestSeason": "Ano todo"
+  },
+  {
+    "id": "col-03",
+    "slug": "romantico-salvador",
+    "title": "Lugares românticos em Salvador",
+    "description": "Passeios e restaurantes com aquele clima de casal, no meio da energia única de Salvador.",
+    "coverImage": "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "experienceIds": [
+      "exp-023",
+      "exp-024",
+      "exp-025",
+      "exp-026",
+      "exp-027"
+    ],
+    "city": "Salvador",
+    "estimatedBudget": "R$ 1.200",
+    "idealDuration": "2 dias",
+    "bestSeason": "Junho"
+  },
+  {
+    "id": "col-04",
+    "slug": "cafes-charme-gramado",
+    "title": "Cafés e charme em Gramado",
+    "description": "Um giro pelos cafés mais aconchegantes da serra gaúcha, ideal para dias frios.",
+    "coverImage": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "experienceIds": [
+      "exp-038",
+      "exp-039",
+      "exp-040",
+      "exp-041",
+      "exp-042"
+    ],
+    "city": "Gramado",
+    "estimatedBudget": "R$ 900",
+    "idealDuration": "2 dias",
+    "bestSeason": "Julho"
+  },
+  {
+    "id": "col-05",
+    "slug": "mirantes-rio-de-janeiro",
+    "title": "Mirantes imperdíveis no Rio de Janeiro",
+    "description": "As vistas mais icônicas da cidade maravilhosa, para quem não abre mão de uma boa fotografia.",
+    "coverImage": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+    "experienceIds": [
+      "exp-046",
+      "exp-047",
+      "exp-048",
+      "exp-049",
+      "exp-050"
+    ],
+    "city": "Rio de Janeiro",
+    "estimatedBudget": "R$ 1.800",
+    "idealDuration": "3 dias",
+    "bestSeason": "Outubro"
+  },
+  {
+    "id": "col-06",
+    "slug": "economica-aracaju",
+    "title": "Viagem econômica em Aracaju",
+    "description": "Como aproveitar o melhor da orla de Aracaju gastando pouco, sem abrir mão da qualidade.",
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+    "experienceIds": [
+      "exp-032",
+      "exp-033",
+      "exp-034",
+      "exp-035",
+      "exp-036"
+    ],
+    "city": "Aracaju",
+    "estimatedBudget": "R$ 700",
+    "idealDuration": "2 dias",
+    "bestSeason": "Ano todo"
+  },
+  {
+    "id": "col-07",
+    "slug": "gastronomico-sao-paulo",
+    "title": "Roteiro gastronômico em São Paulo",
+    "description": "Da cozinha de bairro aos clássicos consagrados, um roteiro para quem viaja com o estômago em primeiro lugar.",
+    "coverImage": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+    "experienceIds": [
+      "exp-055",
+      "exp-056",
+      "exp-057",
+      "exp-058",
+      "exp-059"
+    ],
+    "city": "São Paulo",
+    "estimatedBudget": "R$ 1.000",
+    "idealDuration": "2 dias",
+    "bestSeason": "Ano todo"
+  },
+  {
+    "id": "col-08",
+    "slug": "joias-escondidas-porto-de-galinhas",
+    "title": "Joias escondidas de Porto de Galinhas",
+    "description": "Além das piscinas naturais mais famosas, os cantos de Porto de Galinhas que poucos turistas visitam.",
+    "coverImage": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+    "experienceIds": [
+      "exp-016",
+      "exp-017",
+      "exp-018",
+      "exp-019",
+      "exp-020"
+    ],
+    "city": "Porto de Galinhas",
+    "estimatedBudget": "R$ 1.100",
+    "idealDuration": "3 dias",
+    "bestSeason": "Setembro"
+  }
+]

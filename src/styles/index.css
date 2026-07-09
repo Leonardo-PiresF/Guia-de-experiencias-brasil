@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/**
+ * Mapeia os design tokens para o theme do Tailwind v4.
+ * Isso permite usar classes utilitárias como:
+ * bg-primary, text-main, font-display, rounded-card, shadow-card, etc.
+ */
+@theme {
+  --color-bg-page: var(--color-bg-page);
+  --color-bg-card: var(--color-bg-card);
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-secondary: var(--color-secondary);
+  --color-support: var(--color-support);
+  --color-editorial: var(--color-editorial);
+  --color-text-main: var(--color-text-main);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+  --color-badge-heart: var(--color-badge-heart);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --radius-card: var(--radius-card);
+  --radius-button: var(--radius-button);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-card-hover: var(--shadow-card-hover);
+
+  --container-content: var(--content-width);
+  --container-max: var(--max-width);
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "restaurantes",
+    "label": "Restaurantes",
+    "icon": "UtensilsCrossed",
+    "experienceCount": 13
+  },
+  {
+    "slug": "praias",
+    "label": "Praias",
+    "icon": "Waves",
+    "experienceCount": 11
+  },
+  {
+    "slug": "passeios",
+    "label": "Passeios",
+    "icon": "Compass",
+    "experienceCount": 13
+  },
+  {
+    "slug": "hoteis",
+    "label": "Hotéis",
+    "icon": "BedDouble",
+    "experienceCount": 4
+  },
+  {
+    "slug": "cafes",
+    "label": "Cafés",
+    "icon": "Coffee",
+    "experienceCount": 6
+  },
+  {
+    "slug": "museus",
+    "label": "Museus",
+    "icon": "Landmark",
+    "experienceCount": 5
+  },
+  {
+    "slug": "mirantes",
+    "label": "Mirantes",
+    "icon": "Mountain",
+    "experienceCount": 5
+  },
+  {
+    "slug": "parques",
+    "label": "Parques",
+    "icon": "Trees",
+    "experienceCount": 3
+  }
+]

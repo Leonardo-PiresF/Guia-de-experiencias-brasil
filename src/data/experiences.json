@@ -1,0 +1,4060 @@
+[
+  {
+    "id": "exp-001",
+    "slug": "piscinas-naturais-de-maceio-1",
+    "title": "Piscinas Naturais de Maceió",
+    "description": "Um mergulho nas piscinas naturais de Maceió é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 9.0,
+      "costBenefit": 6.6,
+      "location": 7.8,
+      "atmosphere": 7.6,
+      "wouldReturn": true,
+      "idealFor": [
+        "casais",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -17.0092,
+        -46.1345
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [
+      "family"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-005",
+      "exp-007",
+      "exp-006",
+      "exp-008"
+    ]
+  },
+  {
+    "id": "exp-002",
+    "slug": "praia-do-sunset-em-maceio-2",
+    "title": "Praia do Sunset em Maceió",
+    "description": "Poucos lugares em Maceió entregam um entardecer tão intenso quanto esta praia. Areia branca, coqueiros inclinados e um horizonte que muda de cor a cada minuto. Vale chegar uma hora antes do sol se pôr.",
+    "shortDescription": "O pôr do sol mais fotografado da região.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "praias",
+    "tags": [
+      "pôr do sol",
+      "romântico",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.7,
+      "costBenefit": 6.6,
+      "location": 7.6,
+      "atmosphere": 8.8,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -25.1503,
+        -39.7234
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [
+      "family"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-001",
+      "exp-008",
+      "exp-007",
+      "exp-004"
+    ]
+  },
+  {
+    "id": "exp-003",
+    "slug": "recanto-do-mar-em-maceio-3",
+    "title": "Recanto do Mar em Maceió",
+    "description": "Uma casa simples em Maceió que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.3,
+      "costBenefit": 7.0,
+      "location": 9.8,
+      "atmosphere": 7.9,
+      "wouldReturn": true,
+      "idealFor": [
+        "casais",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -27.8722,
+        -36.7538
+      ],
+      "price": 125,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [
+      "romantic"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-001",
+      "exp-008",
+      "exp-002",
+      "exp-005"
+    ]
+  },
+  {
+    "id": "exp-004",
+    "slug": "sabor-local-de-maceio-4",
+    "title": "Sabor Local de Maceió",
+    "description": "Este restaurante em Maceió preserva receitas passadas de geração em geração. O ambiente é despretensioso, mas o sabor surpreende quem espera algo genérico. Cada prato conta uma história local.",
+    "shortDescription": "Comida regional feita como a da vó.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "restaurantes",
+    "tags": [
+      "comida regional",
+      "tradicional",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.8,
+      "costBenefit": 9.4,
+      "location": 8.1,
+      "atmosphere": 8.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -17.2983,
+        -38.3974
+      ],
+      "price": 40,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [
+      "value"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-009",
+      "exp-003",
+      "exp-002",
+      "exp-006"
+    ]
+  },
+  {
+    "id": "exp-005",
+    "slug": "passeio-de-catamara-em-maceio-5",
+    "title": "Passeio de Catamarã em Maceió",
+    "description": "O passeio de catamarã saindo de Maceió passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 9.5,
+      "costBenefit": 9.1,
+      "location": 8.1,
+      "atmosphere": 8.2,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -21.856,
+        -44.0907
+      ],
+      "price": 145,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-008",
+      "exp-007",
+      "exp-004",
+      "exp-001"
+    ]
+  },
+  {
+    "id": "exp-006",
+    "slug": "trilha-panoramica-de-maceio-6",
+    "title": "Trilha Panorâmica de Maceió",
+    "description": "A trilha em Maceió é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.0,
+      "costBenefit": 7.6,
+      "location": 9.9,
+      "atmosphere": 8.7,
+      "wouldReturn": false,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -14.9385,
+        -36.8072
+      ],
+      "price": 285,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-009",
+      "exp-003",
+      "exp-004",
+      "exp-008"
+    ]
+  },
+  {
+    "id": "exp-007",
+    "slug": "pousada-vista-mar-em-maceio-7",
+    "title": "Pousada Vista Mar em Maceió",
+    "description": "Uma pousada familiar em Maceió, com quartos amplos e uma varanda voltada para o mar. Não tem luxo de resort, mas o custo-benefício e a localização compensam qualquer detalhe mais simples.",
+    "shortDescription": "Conforto simples a poucos passos da areia.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "hoteis",
+    "tags": [
+      "pé na areia",
+      "familiar",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.2,
+      "costBenefit": 7.1,
+      "location": 9.7,
+      "atmosphere": 9.4,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -15.5803,
+        -41.9502
+      ],
+      "price": 605,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1 diária",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-006",
+      "exp-009",
+      "exp-001",
+      "exp-002"
+    ]
+  },
+  {
+    "id": "exp-008",
+    "slug": "cafe-central-de-maceio-8",
+    "title": "Café Central de Maceió",
+    "description": "Escondido em uma rua tranquila de Maceió, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 8.2,
+      "location": 7.8,
+      "atmosphere": 8.6,
+      "wouldReturn": false,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -22.0361,
+        -35.0308
+      ],
+      "price": 20,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "hidden-gem"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-006",
+      "exp-004",
+      "exp-009",
+      "exp-007"
+    ]
+  },
+  {
+    "id": "exp-009",
+    "slug": "mirante-do-horizonte-de-maceio-9",
+    "title": "Mirante do Horizonte de Maceió",
+    "description": "Subir até este mirante em Maceió exige um pouco de fôlego, mas a vista compensa cada degrau. Ao entardecer, a cidade se ilumina aos poucos enquanto o céu ganha tons de laranja e rosa.",
+    "shortDescription": "A vista mais completa da cidade, em 360°.",
+    "city": "Maceió",
+    "state": "AL",
+    "category": "mirantes",
+    "tags": [
+      "vista panorâmica",
+      "pôr do sol",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?q=80&w=800",
+    "score": {
+      "overall": 9.5,
+      "costBenefit": 7.0,
+      "location": 7.5,
+      "atmosphere": 8.8,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maceió - AL",
+      "coordinates": [
+        -21.5351,
+        -39.6473
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "best-view"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-005",
+      "exp-006",
+      "exp-004",
+      "exp-008"
+    ]
+  },
+  {
+    "id": "exp-010",
+    "slug": "piscinas-naturais-de-maragogi-10",
+    "title": "Piscinas Naturais de Maragogi",
+    "description": "Um mergulho nas piscinas naturais de Maragogi é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 9.1,
+      "costBenefit": 6.8,
+      "location": 9.6,
+      "atmosphere": 9.0,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -23.543,
+        -44.6812
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [
+      "family"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-011",
+      "exp-014",
+      "exp-015",
+      "exp-012"
+    ]
+  },
+  {
+    "id": "exp-011",
+    "slug": "praia-do-sunset-em-maragogi-11",
+    "title": "Praia do Sunset em Maragogi",
+    "description": "Poucos lugares em Maragogi entregam um entardecer tão intenso quanto esta praia. Areia branca, coqueiros inclinados e um horizonte que muda de cor a cada minuto. Vale chegar uma hora antes do sol se pôr.",
+    "shortDescription": "O pôr do sol mais fotografado da região.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "praias",
+    "tags": [
+      "pôr do sol",
+      "romântico",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 9.7,
+      "costBenefit": 8.8,
+      "location": 8.5,
+      "atmosphere": 7.3,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -26.6375,
+        -37.7311
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [
+      "guide-pick"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-013",
+      "exp-015",
+      "exp-010",
+      "exp-012"
+    ]
+  },
+  {
+    "id": "exp-012",
+    "slug": "passeio-de-catamara-em-maragogi-12",
+    "title": "Passeio de Catamarã em Maragogi",
+    "description": "O passeio de catamarã saindo de Maragogi passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 8.7,
+      "costBenefit": 6.8,
+      "location": 8.1,
+      "atmosphere": 9.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -28.7256,
+        -36.4029
+      ],
+      "price": 335,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-015",
+      "exp-010",
+      "exp-013",
+      "exp-011"
+    ]
+  },
+  {
+    "id": "exp-013",
+    "slug": "trilha-panoramica-de-maragogi-13",
+    "title": "Trilha Panorâmica de Maragogi",
+    "description": "A trilha em Maragogi é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 7.9,
+      "costBenefit": 7.9,
+      "location": 8.6,
+      "atmosphere": 7.7,
+      "wouldReturn": false,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -8.784,
+        -35.8175
+      ],
+      "price": 280,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-014",
+      "exp-010",
+      "exp-015",
+      "exp-011"
+    ]
+  },
+  {
+    "id": "exp-014",
+    "slug": "recanto-do-mar-em-maragogi-14",
+    "title": "Recanto do Mar em Maragogi",
+    "description": "Uma casa simples em Maragogi que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 8.1,
+      "location": 7.4,
+      "atmosphere": 7.6,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -17.0572,
+        -43.8537
+      ],
+      "price": 65,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [
+      "romantic"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-015",
+      "exp-013",
+      "exp-012",
+      "exp-011"
+    ]
+  },
+  {
+    "id": "exp-015",
+    "slug": "pousada-vista-mar-em-maragogi-15",
+    "title": "Pousada Vista Mar em Maragogi",
+    "description": "Uma pousada familiar em Maragogi, com quartos amplos e uma varanda voltada para o mar. Não tem luxo de resort, mas o custo-benefício e a localização compensam qualquer detalhe mais simples.",
+    "shortDescription": "Conforto simples a poucos passos da areia.",
+    "city": "Maragogi",
+    "state": "AL",
+    "category": "hoteis",
+    "tags": [
+      "pé na areia",
+      "familiar",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 9.2,
+      "location": 9.5,
+      "atmosphere": 7.2,
+      "wouldReturn": false,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Maragogi - AL",
+      "coordinates": [
+        -15.2825,
+        -44.0363
+      ],
+      "price": 190,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1 diária",
+    "authorId": "author-01",
+    "badges": [
+      "value"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-010",
+      "exp-011",
+      "exp-013",
+      "exp-014"
+    ]
+  },
+  {
+    "id": "exp-016",
+    "slug": "piscinas-naturais-de-porto-de-galinhas-16",
+    "title": "Piscinas Naturais de Porto de Galinhas",
+    "description": "Um mergulho nas piscinas naturais de Porto de Galinhas é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 8.0,
+      "costBenefit": 6.8,
+      "location": 8.3,
+      "atmosphere": 8.1,
+      "wouldReturn": false,
+      "idealFor": [
+        "viajantes solo",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -15.186,
+        -35.1821
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-019",
+      "exp-020",
+      "exp-021",
+      "exp-017"
+    ]
+  },
+  {
+    "id": "exp-017",
+    "slug": "praia-do-sunset-em-porto-de-galinhas-17",
+    "title": "Praia do Sunset em Porto de Galinhas",
+    "description": "Poucos lugares em Porto de Galinhas entregam um entardecer tão intenso quanto esta praia. Areia branca, coqueiros inclinados e um horizonte que muda de cor a cada minuto. Vale chegar uma hora antes do sol se pôr.",
+    "shortDescription": "O pôr do sol mais fotografado da região.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "praias",
+    "tags": [
+      "pôr do sol",
+      "romântico",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 9.2,
+      "costBenefit": 8.9,
+      "location": 7.3,
+      "atmosphere": 7.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -26.916,
+        -44.3899
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-016",
+      "exp-021",
+      "exp-018",
+      "exp-019"
+    ]
+  },
+  {
+    "id": "exp-018",
+    "slug": "passeio-de-catamara-em-porto-de-galinhas-18",
+    "title": "Passeio de Catamarã em Porto de Galinhas",
+    "description": "O passeio de catamarã saindo de Porto de Galinhas passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 9.1,
+      "location": 8.6,
+      "atmosphere": 7.1,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -8.6821,
+        -35.8468
+      ],
+      "price": 310,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-017",
+      "exp-019",
+      "exp-016",
+      "exp-021"
+    ]
+  },
+  {
+    "id": "exp-019",
+    "slug": "trilha-panoramica-de-porto-de-galinhas-19",
+    "title": "Trilha Panorâmica de Porto de Galinhas",
+    "description": "A trilha em Porto de Galinhas é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 7.7,
+      "location": 7.2,
+      "atmosphere": 8.0,
+      "wouldReturn": false,
+      "idealFor": [
+        "viajantes solo",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -9.6166,
+        -37.471
+      ],
+      "price": 150,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-020",
+      "exp-016",
+      "exp-017",
+      "exp-021"
+    ]
+  },
+  {
+    "id": "exp-020",
+    "slug": "recanto-do-mar-em-porto-de-galinhas-20",
+    "title": "Recanto do Mar em Porto de Galinhas",
+    "description": "Uma casa simples em Porto de Galinhas que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 6.7,
+      "location": 9.1,
+      "atmosphere": 7.2,
+      "wouldReturn": false,
+      "idealFor": [
+        "grupos de amigos",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -28.8969,
+        -41.0169
+      ],
+      "price": 170,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-019",
+      "exp-016",
+      "exp-017",
+      "exp-022"
+    ]
+  },
+  {
+    "id": "exp-021",
+    "slug": "pousada-vista-mar-em-porto-de-galinhas-21",
+    "title": "Pousada Vista Mar em Porto de Galinhas",
+    "description": "Uma pousada familiar em Porto de Galinhas, com quartos amplos e uma varanda voltada para o mar. Não tem luxo de resort, mas o custo-benefício e a localização compensam qualquer detalhe mais simples.",
+    "shortDescription": "Conforto simples a poucos passos da areia.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "hoteis",
+    "tags": [
+      "pé na areia",
+      "familiar",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 9.5,
+      "costBenefit": 6.7,
+      "location": 7.2,
+      "atmosphere": 9.3,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -9.2849,
+        -39.9487
+      ],
+      "price": 425,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1 diária",
+    "authorId": "author-01",
+    "badges": [
+      "team-fav"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-022",
+      "exp-018",
+      "exp-020",
+      "exp-017"
+    ]
+  },
+  {
+    "id": "exp-022",
+    "slug": "cafe-central-de-porto-de-galinhas-22",
+    "title": "Café Central de Porto de Galinhas",
+    "description": "Escondido em uma rua tranquila de Porto de Galinhas, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "Porto de Galinhas",
+    "state": "PE",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=800",
+    "score": {
+      "overall": 9.7,
+      "costBenefit": 7.1,
+      "location": 9.1,
+      "atmosphere": 7.6,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Porto de Galinhas - PE",
+      "coordinates": [
+        -15.2228,
+        -43.05
+      ],
+      "price": 25,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "trending"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-019",
+      "exp-021",
+      "exp-017",
+      "exp-020"
+    ]
+  },
+  {
+    "id": "exp-023",
+    "slug": "passeio-de-catamara-em-salvador-23",
+    "title": "Passeio de Catamarã em Salvador",
+    "description": "O passeio de catamarã saindo de Salvador passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 9.0,
+      "costBenefit": 8.2,
+      "location": 7.3,
+      "atmosphere": 8.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -27.086,
+        -42.4864
+      ],
+      "price": 90,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-026",
+      "exp-027",
+      "exp-025",
+      "exp-028"
+    ]
+  },
+  {
+    "id": "exp-024",
+    "slug": "trilha-panoramica-de-salvador-24",
+    "title": "Trilha Panorâmica de Salvador",
+    "description": "A trilha em Salvador é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 8.1,
+      "location": 7.9,
+      "atmosphere": 9.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -15.307,
+        -40.1221
+      ],
+      "price": 330,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-026",
+      "exp-030",
+      "exp-023",
+      "exp-031"
+    ]
+  },
+  {
+    "id": "exp-025",
+    "slug": "casa-da-memoria-de-salvador-25",
+    "title": "Casa da Memória de Salvador",
+    "description": "O acervo deste museu em Salvador é pequeno, mas muito bem curado. Em menos de uma hora é possível entender boa parte da formação cultural da cidade, com peças originais e relatos emocionantes.",
+    "shortDescription": "Um mergulho na história local em poucas salas.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "museus",
+    "tags": [
+      "cultura",
+      "história",
+      "indoor"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200",
+      "https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 9.6,
+      "costBenefit": 8.7,
+      "location": 7.5,
+      "atmosphere": 7.8,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -25.5209,
+        -39.2063
+      ],
+      "price": 10,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "trending"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-030",
+      "exp-026",
+      "exp-028",
+      "exp-031"
+    ]
+  },
+  {
+    "id": "exp-026",
+    "slug": "casa-da-memoria-de-salvador-26",
+    "title": "Casa da Memória de Salvador",
+    "description": "O acervo deste museu em Salvador é pequeno, mas muito bem curado. Em menos de uma hora é possível entender boa parte da formação cultural da cidade, com peças originais e relatos emocionantes.",
+    "shortDescription": "Um mergulho na história local em poucas salas.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "museus",
+    "tags": [
+      "cultura",
+      "história",
+      "indoor"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200",
+      "https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 9.0,
+      "costBenefit": 9.0,
+      "location": 7.1,
+      "atmosphere": 7.9,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -26.4452,
+        -41.4189
+      ],
+      "price": 30,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "hidden-gem"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-023",
+      "exp-025",
+      "exp-029",
+      "exp-030"
+    ]
+  },
+  {
+    "id": "exp-027",
+    "slug": "recanto-do-mar-em-salvador-27",
+    "title": "Recanto do Mar em Salvador",
+    "description": "Uma casa simples em Salvador que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 8.8,
+      "costBenefit": 9.0,
+      "location": 8.7,
+      "atmosphere": 7.4,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -23.2183,
+        -36.1617
+      ],
+      "price": 150,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [
+      "value"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-031",
+      "exp-030",
+      "exp-024",
+      "exp-026"
+    ]
+  },
+  {
+    "id": "exp-028",
+    "slug": "sabor-local-de-salvador-28",
+    "title": "Sabor Local de Salvador",
+    "description": "Este restaurante em Salvador preserva receitas passadas de geração em geração. O ambiente é despretensioso, mas o sabor surpreende quem espera algo genérico. Cada prato conta uma história local.",
+    "shortDescription": "Comida regional feita como a da vó.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "restaurantes",
+    "tags": [
+      "comida regional",
+      "tradicional",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 9.1,
+      "costBenefit": 8.5,
+      "location": 8.0,
+      "atmosphere": 8.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -9.6332,
+        -43.7775
+      ],
+      "price": 60,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-031",
+      "exp-025",
+      "exp-030",
+      "exp-027"
+    ]
+  },
+  {
+    "id": "exp-029",
+    "slug": "piscinas-naturais-de-salvador-29",
+    "title": "Piscinas Naturais de Salvador",
+    "description": "Um mergulho nas piscinas naturais de Salvador é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 8.0,
+      "costBenefit": 9.3,
+      "location": 9.3,
+      "atmosphere": 8.1,
+      "wouldReturn": false,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -26.4976,
+        -38.4353
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-030",
+      "exp-026",
+      "exp-025",
+      "exp-024"
+    ]
+  },
+  {
+    "id": "exp-030",
+    "slug": "mirante-do-horizonte-de-salvador-30",
+    "title": "Mirante do Horizonte de Salvador",
+    "description": "Subir até este mirante em Salvador exige um pouco de fôlego, mas a vista compensa cada degrau. Ao entardecer, a cidade se ilumina aos poucos enquanto o céu ganha tons de laranja e rosa.",
+    "shortDescription": "A vista mais completa da cidade, em 360°.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "mirantes",
+    "tags": [
+      "vista panorâmica",
+      "pôr do sol",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 8.9,
+      "location": 8.3,
+      "atmosphere": 7.8,
+      "wouldReturn": false,
+      "idealFor": [
+        "famílias",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -29.4794,
+        -44.279
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "best-view"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-026",
+      "exp-027",
+      "exp-031",
+      "exp-024"
+    ]
+  },
+  {
+    "id": "exp-031",
+    "slug": "cafe-central-de-salvador-31",
+    "title": "Café Central de Salvador",
+    "description": "Escondido em uma rua tranquila de Salvador, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "Salvador",
+    "state": "BA",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?q=80&w=367&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?q=80&w=800",
+    "score": {
+      "overall": 8.4,
+      "costBenefit": 8.0,
+      "location": 9.0,
+      "atmosphere": 9.3,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Salvador - BA",
+      "coordinates": [
+        -27.4625,
+        -35.3404
+      ],
+      "price": 20,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "hidden-gem"
+    ],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-029",
+      "exp-023",
+      "exp-025",
+      "exp-026"
+    ]
+  },
+  {
+    "id": "exp-032",
+    "slug": "piscinas-naturais-de-aracaju-32",
+    "title": "Piscinas Naturais de Aracaju",
+    "description": "Um mergulho nas piscinas naturais de Aracaju é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 8.9,
+      "costBenefit": 7.5,
+      "location": 9.3,
+      "atmosphere": 8.2,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -21.5257,
+        -39.8692
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-036",
+      "exp-037",
+      "exp-035",
+      "exp-033"
+    ]
+  },
+  {
+    "id": "exp-033",
+    "slug": "praia-do-sunset-em-aracaju-33",
+    "title": "Praia do Sunset em Aracaju",
+    "description": "Poucos lugares em Aracaju entregam um entardecer tão intenso quanto esta praia. Areia branca, coqueiros inclinados e um horizonte que muda de cor a cada minuto. Vale chegar uma hora antes do sol se pôr.",
+    "shortDescription": "O pôr do sol mais fotografado da região.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "praias",
+    "tags": [
+      "pôr do sol",
+      "romântico",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 7.6,
+      "costBenefit": 9.3,
+      "location": 8.6,
+      "atmosphere": 8.9,
+      "wouldReturn": false,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -20.5115,
+        -35.5879
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-036",
+      "exp-032",
+      "exp-037",
+      "exp-034"
+    ]
+  },
+  {
+    "id": "exp-034",
+    "slug": "recanto-do-mar-em-aracaju-34",
+    "title": "Recanto do Mar em Aracaju",
+    "description": "Uma casa simples em Aracaju que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 9.1,
+      "costBenefit": 6.9,
+      "location": 9.6,
+      "atmosphere": 8.4,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -21.1472,
+        -43.1
+      ],
+      "price": 55,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-032",
+      "exp-036",
+      "exp-037",
+      "exp-033"
+    ]
+  },
+  {
+    "id": "exp-035",
+    "slug": "sabor-local-de-aracaju-35",
+    "title": "Sabor Local de Aracaju",
+    "description": "Este restaurante em Aracaju preserva receitas passadas de geração em geração. O ambiente é despretensioso, mas o sabor surpreende quem espera algo genérico. Cada prato conta uma história local.",
+    "shortDescription": "Comida regional feita como a da vó.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "restaurantes",
+    "tags": [
+      "comida regional",
+      "tradicional",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 9.1,
+      "costBenefit": 9.2,
+      "location": 8.8,
+      "atmosphere": 7.8,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -23.3148,
+        -44.0829
+      ],
+      "price": 150,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-032",
+      "exp-033",
+      "exp-036",
+      "exp-037"
+    ]
+  },
+  {
+    "id": "exp-036",
+    "slug": "passeio-de-catamara-em-aracaju-36",
+    "title": "Passeio de Catamarã em Aracaju",
+    "description": "O passeio de catamarã saindo de Aracaju passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 7.1,
+      "location": 8.4,
+      "atmosphere": 9.4,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -23.7567,
+        -38.8657
+      ],
+      "price": 245,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-032",
+      "exp-035",
+      "exp-033",
+      "exp-034"
+    ]
+  },
+  {
+    "id": "exp-037",
+    "slug": "parque-das-aguas-de-aracaju-37",
+    "title": "Parque das Águas de Aracaju",
+    "description": "O parque em Aracaju tem trilhas leves, espaço para as crianças correrem e lagos tranquilos. É o tipo de lugar que os moradores locais frequentam todo fim de semana, mas poucos turistas conhecem.",
+    "shortDescription": "Área verde extensa, ideal para um piquenique em família.",
+    "city": "Aracaju",
+    "state": "SE",
+    "category": "parques",
+    "tags": [
+      "família",
+      "natureza",
+      "piquenique"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 7.1,
+      "location": 7.1,
+      "atmosphere": 7.7,
+      "wouldReturn": false,
+      "idealFor": [
+        "viajantes solo",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Aracaju - SE",
+      "coordinates": [
+        -19.9808,
+        -36.3094
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "2h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-036",
+      "exp-035",
+      "exp-034",
+      "exp-032"
+    ]
+  },
+  {
+    "id": "exp-038",
+    "slug": "cafe-central-de-gramado-38",
+    "title": "Café Central de Gramado",
+    "description": "Escondido em uma rua tranquila de Gramado, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1601921004143-2d8a2b3b3f3f?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 8.5,
+      "location": 7.0,
+      "atmosphere": 9.0,
+      "wouldReturn": false,
+      "idealFor": [
+        "casais",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -25.1855,
+        -37.2527
+      ],
+      "price": 40,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-045",
+      "exp-041",
+      "exp-043",
+      "exp-042"
+    ]
+  },
+  {
+    "id": "exp-039",
+    "slug": "cafe-central-de-gramado-39",
+    "title": "Café Central de Gramado",
+    "description": "Escondido em uma rua tranquila de Gramado, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1601921004143-2d8a2b3b3f3f?q=80&w=800",
+    "score": {
+      "overall": 9.6,
+      "costBenefit": 6.9,
+      "location": 7.4,
+      "atmosphere": 8.3,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -9.0991,
+        -36.2486
+      ],
+      "price": 40,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [
+      "trending"
+    ],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-041",
+      "exp-044",
+      "exp-042",
+      "exp-038"
+    ]
+  },
+  {
+    "id": "exp-040",
+    "slug": "recanto-do-mar-em-gramado-40",
+    "title": "Recanto do Mar em Gramado",
+    "description": "Uma casa simples em Gramado que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 9.6,
+      "costBenefit": 8.7,
+      "location": 8.4,
+      "atmosphere": 7.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -13.1521,
+        -40.5051
+      ],
+      "price": 125,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": true,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-043",
+      "exp-038",
+      "exp-039",
+      "exp-041"
+    ]
+  },
+  {
+    "id": "exp-041",
+    "slug": "sabor-local-de-gramado-41",
+    "title": "Sabor Local de Gramado",
+    "description": "Este restaurante em Gramado preserva receitas passadas de geração em geração. O ambiente é despretensioso, mas o sabor surpreende quem espera algo genérico. Cada prato conta uma história local.",
+    "shortDescription": "Comida regional feita como a da vó.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "restaurantes",
+    "tags": [
+      "comida regional",
+      "tradicional",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 9.2,
+      "costBenefit": 7.2,
+      "location": 8.0,
+      "atmosphere": 9.4,
+      "wouldReturn": true,
+      "idealFor": [
+        "casais",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -26.6817,
+        -42.0951
+      ],
+      "price": 55,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [
+      "team-fav"
+    ],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-039",
+      "exp-044",
+      "exp-038",
+      "exp-042"
+    ]
+  },
+  {
+    "id": "exp-042",
+    "slug": "passeio-de-catamara-em-gramado-42",
+    "title": "Passeio de Catamarã em Gramado",
+    "description": "O passeio de catamarã saindo de Gramado passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 8.5,
+      "costBenefit": 8.1,
+      "location": 8.2,
+      "atmosphere": 7.6,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -10.0936,
+        -39.7831
+      ],
+      "price": 265,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-038",
+      "exp-044",
+      "exp-045",
+      "exp-041"
+    ]
+  },
+  {
+    "id": "exp-043",
+    "slug": "trilha-panoramica-de-gramado-43",
+    "title": "Trilha Panorâmica de Gramado",
+    "description": "A trilha em Gramado é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 8.3,
+      "costBenefit": 7.7,
+      "location": 9.6,
+      "atmosphere": 9.3,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -19.259,
+        -43.3612
+      ],
+      "price": 205,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-039",
+      "exp-044",
+      "exp-040",
+      "exp-038"
+    ]
+  },
+  {
+    "id": "exp-044",
+    "slug": "pousada-vista-mar-em-gramado-44",
+    "title": "Pousada Vista Mar em Gramado",
+    "description": "Uma pousada familiar em Gramado, com quartos amplos e uma varanda voltada para o mar. Não tem luxo de resort, mas o custo-benefício e a localização compensam qualquer detalhe mais simples.",
+    "shortDescription": "Conforto simples a poucos passos da areia.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "hoteis",
+    "tags": [
+      "pé na areia",
+      "familiar",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 9.2,
+      "costBenefit": 9.0,
+      "location": 9.7,
+      "atmosphere": 9.6,
+      "wouldReturn": true,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -10.0476,
+        -39.6932
+      ],
+      "price": 470,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1 diária",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-038",
+      "exp-040",
+      "exp-045",
+      "exp-043"
+    ]
+  },
+  {
+    "id": "exp-045",
+    "slug": "mirante-do-horizonte-de-gramado-45",
+    "title": "Mirante do Horizonte de Gramado",
+    "description": "Subir até este mirante em Gramado exige um pouco de fôlego, mas a vista compensa cada degrau. Ao entardecer, a cidade se ilumina aos poucos enquanto o céu ganha tons de laranja e rosa.",
+    "shortDescription": "A vista mais completa da cidade, em 360°.",
+    "city": "Gramado",
+    "state": "RS",
+    "category": "mirantes",
+    "tags": [
+      "vista panorâmica",
+      "pôr do sol",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1690907938160-133874466bb0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "score": {
+      "overall": 8.0,
+      "costBenefit": 7.3,
+      "location": 7.9,
+      "atmosphere": 8.2,
+      "wouldReturn": false,
+      "idealFor": [
+        "grupos de amigos",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Gramado - RS",
+      "coordinates": [
+        -23.8784,
+        -35.5612
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-040",
+      "exp-044",
+      "exp-041",
+      "exp-039"
+    ]
+  },
+  {
+    "id": "exp-046",
+    "slug": "mirante-do-horizonte-de-rio-de-janeiro-46",
+    "title": "Mirante do Horizonte de Rio de Janeiro",
+    "description": "Subir até este mirante em Rio de Janeiro exige um pouco de fôlego, mas a vista compensa cada degrau. Ao entardecer, a cidade se ilumina aos poucos enquanto o céu ganha tons de laranja e rosa.",
+    "shortDescription": "A vista mais completa da cidade, em 360°.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "mirantes",
+    "tags": [
+      "vista panorâmica",
+      "pôr do sol",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 7.6,
+      "costBenefit": 8.1,
+      "location": 9.9,
+      "atmosphere": 7.9,
+      "wouldReturn": false,
+      "idealFor": [
+        "casais",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -13.4069,
+        -35.5795
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-050",
+      "exp-051",
+      "exp-054",
+      "exp-053"
+    ]
+  },
+  {
+    "id": "exp-047",
+    "slug": "mirante-do-horizonte-de-rio-de-janeiro-47",
+    "title": "Mirante do Horizonte de Rio de Janeiro",
+    "description": "Subir até este mirante em Rio de Janeiro exige um pouco de fôlego, mas a vista compensa cada degrau. Ao entardecer, a cidade se ilumina aos poucos enquanto o céu ganha tons de laranja e rosa.",
+    "shortDescription": "A vista mais completa da cidade, em 360°.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "mirantes",
+    "tags": [
+      "vista panorâmica",
+      "pôr do sol",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 8.1,
+      "costBenefit": 7.9,
+      "location": 7.3,
+      "atmosphere": 9.6,
+      "wouldReturn": false,
+      "idealFor": [
+        "viajantes solo",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -13.1282,
+        -44.5704
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-049",
+      "exp-048",
+      "exp-053",
+      "exp-046"
+    ]
+  },
+  {
+    "id": "exp-048",
+    "slug": "piscinas-naturais-de-rio-de-janeiro-48",
+    "title": "Piscinas Naturais de Rio de Janeiro",
+    "description": "Um mergulho nas piscinas naturais de Rio de Janeiro é daquelas experiências que ficam na memória. A maré baixa revela um mar de tons turquesa, com peixinhos coloridos e uma calmaria que convida a ficar horas na água.",
+    "shortDescription": "Águas claras e mornas, ideais para snorkel em família.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "praias",
+    "tags": [
+      "mar calmo",
+      "snorkel",
+      "família"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 8.9,
+      "costBenefit": 9.3,
+      "location": 8.7,
+      "atmosphere": 9.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -9.2876,
+        -44.2192
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-053",
+      "exp-051",
+      "exp-052",
+      "exp-047"
+    ]
+  },
+  {
+    "id": "exp-049",
+    "slug": "praia-do-sunset-em-rio-de-janeiro-49",
+    "title": "Praia do Sunset em Rio de Janeiro",
+    "description": "Poucos lugares em Rio de Janeiro entregam um entardecer tão intenso quanto esta praia. Areia branca, coqueiros inclinados e um horizonte que muda de cor a cada minuto. Vale chegar uma hora antes do sol se pôr.",
+    "shortDescription": "O pôr do sol mais fotografado da região.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "praias",
+    "tags": [
+      "pôr do sol",
+      "romântico",
+      "fotos"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 9.5,
+      "costBenefit": 8.3,
+      "location": 7.4,
+      "atmosphere": 9.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "casais",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -18.2796,
+        -38.8925
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "3h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-054",
+      "exp-051",
+      "exp-047",
+      "exp-052"
+    ]
+  },
+  {
+    "id": "exp-050",
+    "slug": "casa-da-memoria-de-rio-de-janeiro-50",
+    "title": "Casa da Memória de Rio de Janeiro",
+    "description": "O acervo deste museu em Rio de Janeiro é pequeno, mas muito bem curado. Em menos de uma hora é possível entender boa parte da formação cultural da cidade, com peças originais e relatos emocionantes.",
+    "shortDescription": "Um mergulho na história local em poucas salas.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "museus",
+    "tags": [
+      "cultura",
+      "história",
+      "indoor"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200",
+      "https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 7.6,
+      "costBenefit": 7.8,
+      "location": 8.4,
+      "atmosphere": 8.2,
+      "wouldReturn": false,
+      "idealFor": [
+        "grupos de amigos",
+        "viajantes solo"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -14.4392,
+        -41.4919
+      ],
+      "price": 30,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "nenhuma",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-054",
+      "exp-052",
+      "exp-048",
+      "exp-049"
+    ]
+  },
+  {
+    "id": "exp-051",
+    "slug": "passeio-de-catamara-em-rio-de-janeiro-51",
+    "title": "Passeio de Catamarã em Rio de Janeiro",
+    "description": "O passeio de catamarã saindo de Rio de Janeiro passa por recifes, piscinas naturais e pequenas enseadas que só são acessíveis de barco. Inclui paradas para banho e um almoço a bordo, perfeito para grupos e casais.",
+    "shortDescription": "Um dia inteiro navegando pelas águas mais bonitas da costa.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "passeios",
+    "tags": [
+      "barco",
+      "aventura",
+      "dia inteiro"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 9.4,
+      "costBenefit": 8.3,
+      "location": 7.9,
+      "atmosphere": 7.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "casais",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -10.6041,
+        -43.6956
+      ],
+      "price": 200,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-050",
+      "exp-052",
+      "exp-046",
+      "exp-049"
+    ]
+  },
+  {
+    "id": "exp-052",
+    "slug": "trilha-panoramica-de-rio-de-janeiro-52",
+    "title": "Trilha Panorâmica de Rio de Janeiro",
+    "description": "A trilha em Rio de Janeiro é acessível mesmo para quem não tem costume de caminhar, e recompensa com mirantes naturais ao longo do caminho. Melhor horário: início da manhã, para fugir do calor e da luz mais dura.",
+    "shortDescription": "Caminhada leve com vistas de tirar o fôlego.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "passeios",
+    "tags": [
+      "trilha",
+      "natureza",
+      "vista"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?q=80&w=1200",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 9.5,
+      "costBenefit": 7.0,
+      "location": 7.6,
+      "atmosphere": 9.2,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -10.633,
+        -38.4364
+      ],
+      "price": 145,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "5h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": true,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-050",
+      "exp-051",
+      "exp-054",
+      "exp-047"
+    ]
+  },
+  {
+    "id": "exp-053",
+    "slug": "recanto-do-mar-em-rio-de-janeiro-53",
+    "title": "Recanto do Mar em Rio de Janeiro",
+    "description": "Uma casa simples em Rio de Janeiro que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 9.2,
+      "costBenefit": 8.0,
+      "location": 9.2,
+      "atmosphere": 8.9,
+      "wouldReturn": true,
+      "idealFor": [
+        "viajantes solo",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -12.5555,
+        -45.4299
+      ],
+      "price": 65,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-047",
+      "exp-049",
+      "exp-048",
+      "exp-050"
+    ]
+  },
+  {
+    "id": "exp-054",
+    "slug": "parque-das-aguas-de-rio-de-janeiro-54",
+    "title": "Parque das Águas de Rio de Janeiro",
+    "description": "O parque em Rio de Janeiro tem trilhas leves, espaço para as crianças correrem e lagos tranquilos. É o tipo de lugar que os moradores locais frequentam todo fim de semana, mas poucos turistas conhecem.",
+    "shortDescription": "Área verde extensa, ideal para um piquenique em família.",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "category": "parques",
+    "tags": [
+      "família",
+      "natureza",
+      "piquenique"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1200",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 8.1,
+      "location": 8.2,
+      "atmosphere": 9.0,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "Rio de Janeiro - RJ",
+      "coordinates": [
+        -14.5372,
+        -43.3845
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "2h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-050",
+      "exp-051",
+      "exp-049",
+      "exp-048"
+    ]
+  },
+  {
+    "id": "exp-055",
+    "slug": "recanto-do-mar-em-sao-paulo-55",
+    "title": "Recanto do Mar em São Paulo",
+    "description": "Uma casa simples em São Paulo que serve um dos melhores peixes grelhados da região. O cardápio muda com a pesca do dia e o atendimento é daquele jeito caseiro que faz o cliente voltar sempre que passa pela cidade.",
+    "shortDescription": "Frutos do mar frescos com vista para o oceano.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "restaurantes",
+    "tags": [
+      "frutos do mar",
+      "vista pro mar",
+      "tradicional"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 8.3,
+      "costBenefit": 8.7,
+      "location": 9.8,
+      "atmosphere": 8.9,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "quem busca tranquilidade"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -13.7507,
+        -43.3203
+      ],
+      "price": 120,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-059",
+      "exp-058",
+      "exp-056",
+      "exp-057"
+    ]
+  },
+  {
+    "id": "exp-056",
+    "slug": "sabor-local-de-sao-paulo-56",
+    "title": "Sabor Local de São Paulo",
+    "description": "Este restaurante em São Paulo preserva receitas passadas de geração em geração. O ambiente é despretensioso, mas o sabor surpreende quem espera algo genérico. Cada prato conta uma história local.",
+    "shortDescription": "Comida regional feita como a da vó.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "restaurantes",
+    "tags": [
+      "comida regional",
+      "tradicional",
+      "custo-benefício"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 8.3,
+      "costBenefit": 7.6,
+      "location": 7.9,
+      "atmosphere": 8.9,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -28.9987,
+        -45.873
+      ],
+      "price": 75,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": true,
+    "estimatedVisitDuration": "1h30",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-059",
+      "exp-055",
+      "exp-060",
+      "exp-057"
+    ]
+  },
+  {
+    "id": "exp-057",
+    "slug": "casa-da-memoria-de-sao-paulo-57",
+    "title": "Casa da Memória de São Paulo",
+    "description": "O acervo deste museu em São Paulo é pequeno, mas muito bem curado. Em menos de uma hora é possível entender boa parte da formação cultural da cidade, com peças originais e relatos emocionantes.",
+    "shortDescription": "Um mergulho na história local em poucas salas.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "museus",
+    "tags": [
+      "cultura",
+      "história",
+      "indoor"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200",
+      "https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 7.8,
+      "costBenefit": 6.5,
+      "location": 7.8,
+      "atmosphere": 8.3,
+      "wouldReturn": false,
+      "idealFor": [
+        "grupos de amigos",
+        "famílias"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -8.7591,
+        -43.5965
+      ],
+      "price": 35,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "total",
+    "petFriendly": true,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-060",
+      "exp-058",
+      "exp-059",
+      "exp-056"
+    ]
+  },
+  {
+    "id": "exp-058",
+    "slug": "casa-da-memoria-de-sao-paulo-58",
+    "title": "Casa da Memória de São Paulo",
+    "description": "O acervo deste museu em São Paulo é pequeno, mas muito bem curado. Em menos de uma hora é possível entender boa parte da formação cultural da cidade, com peças originais e relatos emocionantes.",
+    "shortDescription": "Um mergulho na história local em poucas salas.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "museus",
+    "tags": [
+      "cultura",
+      "história",
+      "indoor"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200",
+      "https://images.unsplash.com/photo-1554907984-15263bfd63bd?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 7.8,
+      "costBenefit": 8.4,
+      "location": 7.2,
+      "atmosphere": 7.4,
+      "wouldReturn": false,
+      "idealFor": [
+        "quem busca tranquilidade",
+        "grupos de amigos"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -28.126,
+        -43.6458
+      ],
+      "price": 20,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": false,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-057",
+      "exp-055",
+      "exp-060",
+      "exp-056"
+    ]
+  },
+  {
+    "id": "exp-059",
+    "slug": "cafe-central-de-sao-paulo-59",
+    "title": "Café Central de São Paulo",
+    "description": "Escondido em uma rua tranquila de São Paulo, este café serve um dos melhores cappuccinos da cidade. O espaço é pequeno, decorado com bom gosto, e vira ponto de encontro de quem trabalha remoto pela manhã.",
+    "shortDescription": "Grãos especiais e um ambiente aconchegante.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "cafes",
+    "tags": [
+      "café especial",
+      "aconchegante",
+      "wifi"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200",
+      "https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 8.6,
+      "costBenefit": 7.8,
+      "location": 9.5,
+      "atmosphere": 9.7,
+      "wouldReturn": true,
+      "idealFor": [
+        "grupos de amigos",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -16.5881,
+        -37.989
+      ],
+      "price": 55,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "facil",
+    "accessibility": "parcial",
+    "petFriendly": false,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "1h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-057",
+      "exp-055",
+      "exp-060",
+      "exp-058"
+    ]
+  },
+  {
+    "id": "exp-060",
+    "slug": "parque-das-aguas-de-sao-paulo-60",
+    "title": "Parque das Águas de São Paulo",
+    "description": "O parque em São Paulo tem trilhas leves, espaço para as crianças correrem e lagos tranquilos. É o tipo de lugar que os moradores locais frequentam todo fim de semana, mas poucos turistas conhecem.",
+    "shortDescription": "Área verde extensa, ideal para um piquenique em família.",
+    "city": "São Paulo",
+    "state": "SP",
+    "category": "parques",
+    "tags": [
+      "família",
+      "natureza",
+      "piquenique"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=1200",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200",
+      "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?q=80&w=1200"
+    ],
+    "videoPlaceholder": "https://images.unsplash.com/photo-1543059080-f9b1272213d5?q=80&w=800",
+    "score": {
+      "overall": 8.2,
+      "costBenefit": 6.7,
+      "location": 7.7,
+      "atmosphere": 8.5,
+      "wouldReturn": true,
+      "idealFor": [
+        "famílias",
+        "casais"
+      ],
+      "highlights": [
+        "Atendimento atencioso e cuidadoso",
+        "Localização de fácil acesso"
+      ],
+      "warnings": [
+        "Pode ficar cheio em alta temporada"
+      ]
+    },
+    "info": {
+      "address": "São Paulo - SP",
+      "coordinates": [
+        -21.0126,
+        -38.5722
+      ],
+      "price": null,
+      "openingHours": "08:00 – 18:00",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://wa.me/5582000000000"
+    },
+    "difficulty": "moderado",
+    "accessibility": "parcial",
+    "petFriendly": true,
+    "parking": true,
+    "reservationRequired": false,
+    "estimatedVisitDuration": "2h",
+    "authorId": "author-01",
+    "badges": [],
+    "featured": false,
+    "special": false,
+    "publishedAt": "2026-05-01",
+    "relatedIds": [
+      "exp-059",
+      "exp-058",
+      "exp-056",
+      "exp-055"
+    ]
+  }
+]
